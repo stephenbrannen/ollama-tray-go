@@ -1,5 +1,5 @@
 # The test container: a session D-Bus, the tray built from this checkout, and the compiled e2e test.
-FROM golang:1.26.9-trixie@sha256:f06b7122f888680048afb247c4e5f49c0069eb6c4c1ccae0f3f4834527a8d22c AS build
+FROM golang:1.26.12-trixie@sha256:b2c8c53becd3d01a624909c470eb30447fd04bbdd6785b24dfc6ec9842f73045 AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
